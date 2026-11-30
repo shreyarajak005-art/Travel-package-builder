@@ -1,0 +1,1 @@
+<%@ page contentType="text/html;charset=UTF-8" %><!doctype html><html><body><p>Booking could not be completed.</p><p><%=request.getAttribute("error")==null?"":request.getAttribute("error")%></p><a href="${pageContext.request.contextPath}/packages">Back to packages</a></body></html>
